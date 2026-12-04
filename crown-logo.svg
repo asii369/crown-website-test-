@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Crown Plastics crowned CP logo</title>
+  <desc id="logo-description">A gold crown above matching gold C and navy P lettering.</desc>
+  <g fill="#c8a13b">
+    <path d="M72 64 62 32l29 18 29-34 29 34 29-18-10 32z"/>
+    <rect x="72" y="65" width="96" height="9" rx="3"/>
+    <circle cx="62" cy="29" r="5"/>
+    <circle cx="120" cy="14" r="5"/>
+    <circle cx="178" cy="29" r="5"/>
+  </g>
+  <text x="45" y="174" fill="#c8a13b" font-family="Georgia, serif" font-size="103">C</text>
+  <text x="125" y="174" fill="#263746" font-family="Georgia, serif" font-size="103">P</text>
+</svg>

@@ -8,15 +8,15 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
 
   <div class="page-loader" id="pageLoader" aria-label="Loading Crown Plastics website">
     <div class="loader-mark">
-      <span>CP</span>
-      <div class="loader-line"><i></i></div>
+      <img src="crown-logo.svg" alt="" class="loader-logo" />
       <p>Crown Plastics</p>
+      <span class="loader-tagline">Wholesale &amp; Retail · Chennai · Since 1984</span>
     </div>
   </div>
 
@@ -39,7 +39,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#" class="logo">
-        <span class="logo-badge">CP</span>
+        <img src="crown-logo.svg" alt="" class="logo-mark" />
         <div class="logo-text">
           <strong>Crown Plastics</strong>
           <small>Packaging Solutions • Chennai</small>
@@ -67,10 +67,14 @@
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content reveal">
-        <span class="pill">B2B Wholesale &amp; Retail • Fast Dispatch Across Chennai</span>
-        <h1>Reliable Packaging Supplies for Restaurants, Cloud Kitchens &amp; Industries</h1>
+        <div class="hero-brand">
+          <img src="crown-logo.svg" alt="" />
+          <span>Crown Plastics</span>
+        </div>
+        <span class="pill">Serving Chennai since 1984 • Wholesale &amp; Retail</span>
+        <h1>Packaging essentials, supplied reliably.</h1>
         <p>
-          Direct wholesale rates on food-grade disposable containers, industrial &amp; manual stretch films, catering aluminium foils, and commercial packaging essentials.
+          Trusted packaging supplies for restaurants, cloud kitchens, retailers, and industry — with wholesale and retail options.
         </p>
         <div class="hero-actions">
           <a href="https://wa.me/917358316610?text=Hello%20Crown%20Plastics,%20please%20share%20your%20wholesale%20price%20list." target="_blank" rel="noopener" class="btn btn-whatsapp">
@@ -80,12 +84,12 @@
         </div>
         <div class="hero-stats">
           <div>
-            <strong>100% Food-Grade</strong>
-            <span>BPA-Free &amp; Microwave Safe</span>
+            <strong>Since 1984</strong>
+            <span>A local packaging legacy</span>
           </div>
           <div>
-            <strong>Bulk &amp; Carton Deals</strong>
-            <span>Competitive Wholesale Pricing</span>
+            <strong>25 ml to 2 L</strong>
+            <span>Round food containers</span>
           </div>
           <div>
             <strong>Same-Day Dispatch</strong>
@@ -98,7 +102,7 @@
         <h3>Quick Wholesale Price Check</h3>
         <p>Need urgent stock for your kitchen, warehouse, or retail shop? Message our team directly.</p>
         <ul class="quick-list">
-          <li>✔ Round &amp; Rectangular Meal Containers (250ml – 1000ml)</li>
+          <li>✔ Round Containers (25 ml – 2 L)</li>
           <li>✔ Manual &amp; Machine Grade Stretch Wrap Rolls</li>
           <li>✔ Heavy-Duty Catering Aluminium Foil &amp; Containers</li>
           <li>✔ Carry Bags, Cling Film, Paper Cups &amp; Cutlery</li>
@@ -135,8 +139,14 @@
           <p class="card-desc">
             Leak-proof, stackable, microwave-safe PP containers engineered for biriyani, gravies, cloud kitchens, and takeaway delivery.
           </p>
+          <div class="capacity-range" aria-label="Round containers available from 25 millilitres to 2 litres">
+            <span>25 ml</span>
+            <span class="capacity-range-line" aria-hidden="true"></span>
+            <span>2 L</span>
+            <span class="capacity-range-label">Round container sizes</span>
+          </div>
           <ul class="spec-list">
-            <li><strong>Round Containers:</strong> 250ml, 300ml, 500ml, 750ml, 1000ml</li>
+            <li><strong>Round Containers:</strong> 25 ml to 2 L capacity range</li>
             <li><strong>Rectangular Boxes:</strong> 500ml, 650ml, 750ml, 1000ml</li>
             <li><strong>Meal Trays:</strong> 3-CP, 4-CP, 5-CP &amp; 8-CP Thali Trays</li>
             <li><strong>Portion &amp; Sweet Boxes:</strong> 50ml–150ml chutney cups, 250g–1kg boxes</li>
@@ -217,8 +227,8 @@
 
       <div class="features-grid">
         <div class="feature-box reveal">
-          <h4>Direct Wholesale Margins</h4>
-          <p>Tiered carton pricing designed to lower your per-order packaging cost whether you buy 5 cartons or 500.</p>
+          <h4>A Local Legacy Since 1984</h4>
+          <p>Serving Chennai businesses with packaging supplies for more than four decades.</p>
         </div>
         <div class="feature-box reveal">
           <h4>Ready Stock Availability</h4>
@@ -279,7 +289,7 @@
 
         <div class="form-group">
           <label for="orderDetails">Items, Sizes &amp; Estimated Quantity *</label>
-          <textarea id="orderDetails" rows="4" placeholder="e.g., 500ml round containers (10 cartons), 18-inch stretch film (20 rolls), 72m aluminium foil (15 rolls)" required></textarea>
+          <textarea id="orderDetails" rows="4" placeholder="e.g., 500 ml round containers (10 cartons), 18-inch stretch film (20 rolls), 72 m aluminium foil (15 rolls)" required></textarea>
         </div>
 
         <button type="submit" class="btn btn-whatsapp btn-full">
@@ -356,7 +366,7 @@
       window.setTimeout(function () {
         document.getElementById("pageLoader").classList.add("hidden");
         document.body.classList.add("page-ready");
-      }, 700);
+      }, 1300);
     });
 
     const revealObserver = new IntersectionObserver(function (entries) {
