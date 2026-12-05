@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body id="top">
 
   <div class="page-loader" id="pageLoader" aria-label="Loading Crown Plastics website">
     <div class="loader-mark">
@@ -38,7 +38,7 @@
   <!-- Header & Navigation -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="logo">
+      <a href="#top" class="logo" aria-label="Crown Plastics home">
         <img src="crown-logo.svg" alt="" class="logo-mark" />
         <div class="logo-text">
           <strong>Crown Plastics</strong>
@@ -101,6 +101,7 @@
       <div class="hero-card reveal">
         <h3>Quick Wholesale Price Check</h3>
         <p>Need urgent stock for your kitchen, warehouse, or retail shop? Message our team directly.</p>
+        <img class="hero-product-image" src="bagasse-tableware.svg" alt="Sugar cane bagasse plates and bowls" />
         <ul class="quick-list">
           <li>✔ Round Containers (25 ml – 2 L)</li>
           <li>✔ Manual &amp; Machine Grade Stretch Wrap Rolls</li>
@@ -122,11 +123,13 @@
       </div>
 
       <div class="product-filters" aria-label="Filter products">
-        <button class="filter-btn active" type="button" data-filter="all">All Products</button>
-        <button class="filter-btn" type="button" data-filter="containers">Containers</button>
-        <button class="filter-btn" type="button" data-filter="films">Films</button>
-        <button class="filter-btn" type="button" data-filter="foils">Foils</button>
-        <button class="filter-btn" type="button" data-filter="allied">Allied Supplies</button>
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Products</button>
+        <button class="filter-btn" type="button" data-filter="containers" aria-pressed="false">Containers</button>
+        <button class="filter-btn" type="button" data-filter="films" aria-pressed="false">Films</button>
+        <button class="filter-btn" type="button" data-filter="foils" aria-pressed="false">Foils</button>
+        <button class="filter-btn" type="button" data-filter="cutlery" aria-pressed="false">Wooden Cutlery</button>
+        <button class="filter-btn" type="button" data-filter="bagasse" aria-pressed="false">Bagasse Tableware</button>
+        <button class="filter-btn" type="button" data-filter="allied" aria-pressed="false">Allied Supplies</button>
       </div>
 
       <div class="product-grid" id="productGrid">
@@ -139,12 +142,7 @@
           <p class="card-desc">
             Leak-proof, stackable, microwave-safe PP containers engineered for biriyani, gravies, cloud kitchens, and takeaway delivery.
           </p>
-          <div class="capacity-range" aria-label="Round containers available from 25 millilitres to 2 litres">
-            <span>25 ml</span>
-            <span class="capacity-range-line" aria-hidden="true"></span>
-            <span>2 L</span>
-            <span class="capacity-range-label">Round container sizes</span>
-          </div>
+          <img class="product-catalogue-image" src="containers-product.svg" alt="Stacked disposable food containers" loading="lazy" decoding="async" />
           <ul class="spec-list">
             <li><strong>Round Containers:</strong> 25 ml to 2 L capacity range</li>
             <li><strong>Rectangular Boxes:</strong> 500ml, 650ml, 750ml, 1000ml</li>
@@ -164,6 +162,7 @@
           <p class="card-desc">
             High-clarity, puncture-resistant LLDPE stretch wrap for pallet securing, warehouse logistics, and food-grade cling film for kitchens.
           </p>
+          <img class="product-catalogue-image" src="films-product.svg" alt="Stretch film rolls for packaging" loading="lazy" decoding="async" />
           <ul class="spec-list">
             <li><strong>Manual Stretch Film:</strong> 12", 18", 24" widths (23–30 micron)</li>
             <li><strong>Machine Grade Rolls:</strong> High pre-stretch rolls for automated wrapping</li>
@@ -183,6 +182,7 @@
           <p class="card-desc">
             Heat-retaining aluminium foil rolls, pop-up sheets, and disposable foil containers for hot food packing, baking, and catering.
           </p>
+          <img class="product-catalogue-image" src="foils-product.svg" alt="Aluminium foil roll and catering tray" loading="lazy" decoding="async" />
           <ul class="spec-list">
             <li><strong>Catering Foil Rolls:</strong> 9m, 18m, 72m &amp; 1kg net weight rolls</li>
             <li><strong>Thickness Options:</strong> 11 micron, 14 micron &amp; 18 micron heavy-duty</li>
@@ -194,7 +194,59 @@
           </a>
         </article>
 
-        <!-- Category 4: Allied Packaging -->
+        <!-- Category 4: Wooden Cutlery -->
+        <article class="product-card cutlery-card reveal" data-category="cutlery">
+          <div class="card-badge">Eco-Friendly</div>
+          <div class="card-icon" aria-hidden="true">🌿</div>
+          <h3>Wooden Spoons &amp; Forks</h3>
+          <p class="card-desc">
+            Food-safe wooden cutlery for takeaways, catering, and everyday serving — a natural alternative to plastic utensils.
+          </p>
+          <img
+            class="cutlery-catalogue-image"
+            src="wooden-cutlery-catalogue.png"
+            alt="Premium wooden cutlery catalogue showing 160 mm, 140 mm, and 110 mm spoons, a 160 mm fork, and a 90 mm fruit pick."
+            loading="lazy"
+            decoding="async"
+          />
+          <ul class="spec-list">
+            <li><strong>Wooden Spoons:</strong> 160 mm, 140 mm &amp; 110 mm</li>
+            <li><strong>Wooden Fork:</strong> 160 mm</li>
+            <li><strong>Fruit Pick:</strong> 90 mm</li>
+            <li><strong>Ideal for:</strong> Takeaways, catering, desserts &amp; events</li>
+          </ul>
+          <a href="https://wa.me/917358316610?text=Hi%20Crown%20Plastics,%20I%20would%20like%20rates%20for%20wooden%20spoons,%20forks,%20and%20fruit%20picks." target="_blank" rel="noopener" class="card-link">
+            Enquire Wooden Cutlery Rates →
+          </a>
+        </article>
+
+        <!-- Category 5: Biodegradable Bagasse Tableware -->
+        <article class="product-card bagasse-card reveal" data-category="bagasse">
+          <div class="card-badge">Compostable</div>
+          <div class="card-icon" aria-hidden="true">🌾</div>
+          <h3>Sugar Cane Bagasse Plates &amp; Bowls</h3>
+          <p class="card-desc">
+            Sturdy, food-safe tableware made from sugar cane fibre for catering, events, takeaway meals, and everyday serving.
+          </p>
+          <img
+            class="product-catalogue-image"
+            src="bagasse-tableware.svg"
+            alt="Illustration of compostable sugar cane bagasse plates and bowls"
+            loading="lazy"
+            decoding="async"
+          />
+          <ul class="spec-list">
+            <li><strong>Plates:</strong> Round and compartment options for meals and snacks</li>
+            <li><strong>Bowls:</strong> Soup, curry, dessert, and serving sizes</li>
+            <li><strong>Suitable for:</strong> Hot and cold food service</li>
+            <li><strong>Ideal for:</strong> Caterers, events, restaurants, and eco-conscious brands</li>
+          </ul>
+          <a href="https://wa.me/917358316610?text=Hi%20Crown%20Plastics,%20I%20would%20like%20rates%20for%20sugar%20cane%20bagasse%20plates%20and%20bowls." target="_blank" rel="noopener" class="card-link">
+            Enquire Bagasse Rates →
+          </a>
+        </article>
+
+        <!-- Category 6: Allied Packaging -->
         <article class="product-card reveal" data-category="allied">
           <div class="card-badge">Complete Store</div>
           <div class="card-icon">🛍️</div>
@@ -202,10 +254,11 @@
           <p class="card-desc">
             One-stop wholesale sourcing for daily restaurant, bakery, and retail counter packaging consumables.
           </p>
+          <img class="product-catalogue-image" src="allied-product.svg" alt="Carry bag, paper cup, and packaging tape supplies" loading="lazy" decoding="async" />
           <ul class="spec-list">
             <li><strong>Carry Bags &amp; Pouches:</strong> Non-woven bags, zip-lock &amp; stand-up pouches</li>
             <li><strong>Cups &amp; Glasses:</strong> Paper tea cups, ripple cups, clear PET juice glasses</li>
-            <li><strong>Eco Cutlery &amp; Tissues:</strong> Birchwood spoons/forks, paper napkins, straws</li>
+            <li><strong>Napkins &amp; Straws:</strong> Paper napkins, tissues, and drinking straws</li>
             <li><strong>Tapes &amp; Strapping:</strong> BOPP packaging tapes (transparent/brown)</li>
           </ul>
           <a href="https://wa.me/917358316610?text=Hi%20Crown%20Plastics,%20I%20would%20like%20to%20enquire%20about%20Carry%20Bags,%20Cups,%20and%20Allied%20Packaging." target="_blank" rel="noopener" class="card-link">
@@ -261,26 +314,28 @@
       <form class="quote-form reveal" id="whatsappQuoteForm">
         <div class="form-group">
           <label for="buyerName">Your Name *</label>
-          <input type="text" id="buyerName" placeholder="e.g., Karthik" required />
+          <input type="text" id="buyerName" name="buyerName" autocomplete="name" placeholder="e.g., Karthik" required />
         </div>
 
         <div class="form-group">
           <label for="businessName">Business / Restaurant Name</label>
-          <input type="text" id="businessName" placeholder="e.g., Spice Kitchen / ABC Logistics" />
+          <input type="text" id="businessName" name="businessName" autocomplete="organization" placeholder="e.g., Spice Kitchen / ABC Logistics" />
         </div>
 
         <div class="form-row">
           <div class="form-group">
             <label for="buyerPhone">Phone / WhatsApp Number *</label>
-            <input type="tel" id="buyerPhone" placeholder="+91 98XXX XXXXX" required />
+            <input type="tel" id="buyerPhone" name="buyerPhone" autocomplete="tel" inputmode="tel" placeholder="+91 98XXX XXXXX" required />
           </div>
 
           <div class="form-group">
             <label for="productCategory">Product Category *</label>
-            <select id="productCategory" required>
+            <select id="productCategory" name="productCategory" required>
               <option value="Disposable Food Containers">Disposable Food Containers</option>
               <option value="Stretch & Cling Films">Stretch &amp; Cling Films</option>
               <option value="Aluminium Foils & Trays">Aluminium Foils &amp; Trays</option>
+              <option value="Wooden Spoons & Forks">Wooden Spoons &amp; Forks</option>
+              <option value="Sugar Cane Bagasse Plates & Bowls">Sugar Cane Bagasse Plates &amp; Bowls</option>
               <option value="Carry Bags, Cups & Allied Items">Carry Bags, Cups &amp; Allied Items</option>
               <option value="Mixed / Full Kitchen Supply">Mixed / Full Kitchen Supply</option>
             </select>
@@ -289,7 +344,7 @@
 
         <div class="form-group">
           <label for="orderDetails">Items, Sizes &amp; Estimated Quantity *</label>
-          <textarea id="orderDetails" rows="4" placeholder="e.g., 500 ml round containers (10 cartons), 18-inch stretch film (20 rolls), 72 m aluminium foil (15 rolls)" required></textarea>
+          <textarea id="orderDetails" name="orderDetails" rows="4" placeholder="e.g., 500 ml round containers (10 cartons), 18-inch stretch film (20 rolls), 72 m aluminium foil (15 rolls)" required></textarea>
         </div>
 
         <button type="submit" class="btn btn-whatsapp btn-full">
@@ -309,9 +364,10 @@
       <div>
         <h4>Quick Links</h4>
         <ul>
-          <li><a href="#products">Disposable Containers</a></li>
-          <li><a href="#products">Stretch &amp; Cling Films</a></li>
-          <li><a href="#products">Aluminium Foils</a></li>
+          <li><a href="#products" data-filter-link="containers">Disposable Containers</a></li>
+          <li><a href="#products" data-filter-link="films">Stretch &amp; Cling Films</a></li>
+          <li><a href="#products" data-filter-link="foils">Aluminium Foils</a></li>
+          <li><a href="#products" data-filter-link="bagasse">Bagasse Plates &amp; Bowls</a></li>
           <li><a href="#bulk-quote">Bulk Quote Form</a></li>
         </ul>
       </div>
@@ -369,18 +425,26 @@
       }, 1300);
     });
 
-    const revealObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
+    const revealElements = document.querySelectorAll(".reveal");
 
-    document.querySelectorAll(".reveal").forEach(function (element) {
-      revealObserver.observe(element);
-    });
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealElements.forEach(function (element) {
+        revealObserver.observe(element);
+      });
+    } else {
+      revealElements.forEach(function (element) {
+        element.classList.add("visible");
+      });
+    }
 
     const menuToggle = document.getElementById("menuToggle");
     const mainNav = document.getElementById("mainNav");
@@ -397,7 +461,25 @@
         mainNav.classList.remove("open");
         menuToggle.classList.remove("open");
         menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
       });
+    });
+
+    document.querySelectorAll("[data-filter-link]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        const filterButton = document.querySelector('.filter-btn[data-filter="' + link.dataset.filterLink + '"]');
+        if (filterButton) filterButton.click();
+      });
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && mainNav.classList.contains("open")) {
+        mainNav.classList.remove("open");
+        menuToggle.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
+        menuToggle.focus();
+      }
     });
 
     document.querySelectorAll(".filter-btn").forEach(function (button) {
@@ -406,8 +488,10 @@
 
         document.querySelectorAll(".filter-btn").forEach(function (item) {
           item.classList.remove("active");
+          item.setAttribute("aria-pressed", "false");
         });
         button.classList.add("active");
+        button.setAttribute("aria-pressed", "true");
 
         document.querySelectorAll(".product-card").forEach(function (card) {
           const shouldShow = filter === "all" || card.dataset.category === filter;

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Allied packaging supplies</title><desc id="desc">Carry bag, paper cup, and packaging tape supplies.</desc>
+  <rect width="640" height="300" rx="28" fill="#f5f1e9"/>
+  <g stroke="#35536e" stroke-width="8" stroke-linejoin="round">
+    <path d="M135 104h128l-12 137H147z" fill="#fff"/><path d="M166 104c0-50 66-50 66 0" fill="none"/>
+    <path d="M326 112h102l-8 115H334z" fill="#dce9ec"/><path d="M326 112h102l-10 25H336z" fill="#c8a13b"/>
+    <circle cx="520" cy="170" r="55" fill="#d5e5df"/><circle cx="520" cy="170" r="25" fill="#fff"/>
+  </g>
+  <path d="M92 246h460" stroke="#c8a13b" stroke-width="9" stroke-linecap="round" opacity=".6"/>
+</svg>

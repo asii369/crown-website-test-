@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Sugar cane bagasse plates and bowls</title>
+  <desc id="desc">A warm product illustration showing compostable bagasse plates and bowls.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f0df"/>
+      <stop offset="1" stop-color="#e7d4ad"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf6"/>
+      <stop offset="1" stop-color="#e7dcc3"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#6f5011" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="420" rx="34" fill="url(#bg)"/>
+  <path d="M46 326c116-52 188-32 282 5 91 32 184 30 266-12" fill="none" stroke="#c8a13b" stroke-opacity=".18" stroke-width="22" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="237" cy="244" rx="159" ry="83" fill="#d4c5a5" transform="rotate(-12 237 244)"/>
+    <ellipse cx="237" cy="228" rx="159" ry="83" fill="url(#plate)" transform="rotate(-12 237 228)"/>
+    <ellipse cx="237" cy="226" rx="114" ry="55" fill="none" stroke="#d2c29f" stroke-width="7" transform="rotate(-12 237 226)"/>
+    <path d="M172 188c30-18 83-25 129-10" fill="none" stroke="#c8a13b" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="408" cy="209" rx="123" ry="66" fill="#c6b28b" transform="rotate(15 408 209)"/>
+    <ellipse cx="408" cy="191" rx="123" ry="66" fill="url(#plate)" transform="rotate(15 408 191)"/>
+    <ellipse cx="408" cy="188" rx="83" ry="40" fill="#d8c8a6" transform="rotate(15 408 188)"/>
+    <ellipse cx="408" cy="184" rx="73" ry="33" fill="#f8f2e4" transform="rotate(15 408 184)"/>
+  </g>
+  <g fill="#806018" opacity=".78">
+    <path d="M123 104c34 16 54 38 61 67-28-18-49-39-61-67z"/>
+    <path d="M122 105c5 35 21 61 48 79-5-31-21-58-48-79z"/>
+    <path d="M516 90c-30 19-48 43-54 73 27-19 45-43 54-73z"/>
+    <path d="M517 91c-2 34-16 61-42 81 3-32 17-59 42-81z"/>
+  </g>
+  <text x="320" y="355" text-anchor="middle" fill="#6f5011" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">BAGASSE TABLEWARE</text>
+</svg>

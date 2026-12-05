@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Disposable food containers</title><desc id="desc">Stacked takeaway food containers in a soft blue palette.</desc>
+  <rect width="640" height="300" rx="28" fill="#f1f5f7"/>
+  <g stroke="#35536e" stroke-width="8" stroke-linejoin="round">
+    <path d="M172 105h250l-18 116H190z" fill="#fff"/>
+    <path d="M172 105h250l-18 28H190z" fill="#dbe8ee"/>
+    <path d="M195 75h250l-18 116H213z" fill="#fff"/>
+    <path d="M195 75h250l-18 28H213z" fill="#e6f0f3"/>
+  </g>
+  <path d="M230 150h158M224 175h148" stroke="#c8a13b" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+  <circle cx="488" cy="88" r="31" fill="#c8a13b" opacity=".18"/><path d="M470 88h36M488 70v36" stroke="#806018" stroke-width="6" stroke-linecap="round"/>
+</svg>

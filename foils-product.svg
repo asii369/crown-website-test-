@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Aluminium foils and trays</title><desc id="desc">A foil roll and catering tray illustration.</desc>
+  <rect width="640" height="300" rx="28" fill="#f2f3f4"/>
+  <g stroke="#66727a" stroke-width="8" stroke-linejoin="round">
+    <ellipse cx="215" cy="152" rx="72" ry="83" fill="#dce1e5"/><ellipse cx="215" cy="152" rx="26" ry="34" fill="#fff"/>
+    <path d="M215 69h176l44 42-44 124H215" fill="#bfc8ce"/>
+    <path d="M391 69l44 42-44 124" fill="#eef1f2"/>
+    <path d="M300 154h177l-22 70H322z" fill="#e1e5e7"/>
+  </g>
+  <path d="M113 246h405" stroke="#c8a13b" stroke-width="9" stroke-linecap="round" opacity=".65"/>
+</svg>

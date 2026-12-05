@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Stretch and cling films</title><desc id="desc">Packaging film rolls ready for commercial use.</desc>
+  <rect width="640" height="300" rx="28" fill="#eef4f2"/>
+  <g stroke="#35536e" stroke-width="8">
+    <ellipse cx="230" cy="157" rx="76" ry="91" fill="#d9e9e6"/><ellipse cx="230" cy="157" rx="30" ry="41" fill="#fff"/>
+    <path d="M230 66h182c31 0 54 40 54 91s-23 91-54 91H230" fill="#b9d8d1"/>
+    <ellipse cx="412" cy="157" rx="54" ry="91" fill="#dceee9"/><ellipse cx="412" cy="157" rx="19" ry="43" fill="#fff"/>
+  </g>
+  <path d="M120 246c108-18 209-18 330 0" fill="none" stroke="#c8a13b" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+</svg>
